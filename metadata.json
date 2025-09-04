@@ -1,0 +1,6 @@
+{
+  "name": "again zen",
+  "description": "An AI-powered e-commerce store with a real-time admin dashboard and offline-first capabilities, built on React & Supabase.",
+  "requestFramePermissions": [],
+  "prompt": "bro these descriptions are too damn long"
+}
