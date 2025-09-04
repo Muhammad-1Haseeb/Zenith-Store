@@ -15,8 +15,8 @@ First, understand that the foundations of this kingdom are already laid and are 
 Your code must integrate with this existing foundation perfectly.
 
 *   **The Keys to the Kingdom:**
-    *   **Supabase Project URL:** `https://zirfiaffifoqauixepsq.supabase.co`
-    *   **Supabase Anon Key:** `eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InppcmZpYWZmaWZvcWF1aXhlcHNxIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTM0NDEyODQsImV4cCI6MjA2OTAxNzI4NH0.BSHfPbsvaPBScPWuEXA36WYsD6w6ggngoliJ1wuVBN0`
+    *   **Supabase Project URL:** `****************************`
+    *   **Supabase Anon Key: **  `****************************`
 
 *   **What Has Been Built:**
     *   **Database Schema:** The tables `products` and `orders` have been created.
