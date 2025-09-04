@@ -59,12 +59,11 @@ const Footer: React.FC = () => {
                 <div className="mt-12 pt-8 border-t border-gray-200 text-center text-sm text-gray-500">
                     <div className="flex justify-center items-center gap-4 sm:gap-6 mb-4 flex-wrap">
                         <button onClick={() => setIsHireModalOpen(true)} className="text-sm font-medium text-gray-500 hover:text-gray-900 transition-colors">
-                           ✨ Built by Haseeb - For Hire
                         </button>
                         <span className="text-gray-300 hidden sm:inline">|</span>
                         <Link to="/admin/login" className="text-sm text-gray-500 hover:text-gray-900">Admin Login</Link>
                     </div>
-                    <p>&copy; {new Date().getFullYear()} The {STORE_CONFIG.name}. Built for Haseeb.</p>
+                    <p>&copy; {new Date().getFullYear()} The {STORE_CONFIG.name}. Built by Haseeb.</p>
                 </div>
             </div>
         </footer>
